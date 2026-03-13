@@ -1,0 +1,32 @@
+# Binaries
+twitter-x-mcp
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Browser profile
+chrome-profile/
+
+# Sensitive files - DO NOT COMMIT
+twitter_cookies.json
+*.cookies.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
